@@ -183,7 +183,7 @@ No. Sitch makes no network connections at all. Captures stay in memory and on yo
 until *you* save or share them.
 
 **Which versions of Windows and macOS are supported?**
-Windows 10 version 1903 or later and all Windows 11 releases (x64). macOS 15 Sequoia or later,
+Windows 10 version 2004 or later and all Windows 11 releases (x64). macOS 15 Sequoia or later,
 on both Apple Silicon and Intel Macs.
 
 **Why does the Mac version ask for Screen Recording permission?**
@@ -219,7 +219,7 @@ shipped in v0.2.0. Existing settings migrate automatically.
 
 ## Requirements
 
-**Windows** — Windows 10 1903+ or Windows 11 (x64). No runtime, no installer, no admin rights.
+**Windows** — Windows 10 2004+ or Windows 11 (x64). No runtime, no installer, no admin rights.
 
 **Mac** — macOS 15 Sequoia or later, Apple Silicon or Intel. Screen Recording permission
 (requested on first launch).

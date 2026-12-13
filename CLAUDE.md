@@ -20,7 +20,7 @@ Versioning & release and Guardrails cover both.
   cancel, editor tabs, remembered window size). **When they disagree, the code is the truth.**
 
 ## Stack
-- .NET 10 WPF, C#, TFM `net10.0-windows10.0.19041.0`, x64. Windows 10 1903+ / 11.
+- .NET 10 WPF, C#, TFM `net10.0-windows10.0.19041.0`, x64. Windows 10 2004+ / 11.
 - Single project, **no `.sln`** — always target `windows/Sitch/Sitch.csproj`.
 - Only two NuGet deps: `H.NotifyIcon.Wpf` (tray) and `PDFsharp-wpf` (PDF). All Win32 P/Invoke is
   hand-written in `windows/Sitch/Capture/Native.cs` — there is no CsWin32.
